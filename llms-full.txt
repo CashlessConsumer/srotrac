@@ -421,7 +421,7 @@ Social media monitor · tracked SROs
 
  How this is monitored 
 
- The daily refresh re-fetches the SROs’ own pages, then a drift check ( scripts/social_check.py ) confirms every ✓-marked account is still linked from its official site. Last drift check 2026-11-29: 23/23 official-site links still live. 
+ The daily refresh re-fetches the SROs’ own pages, then a drift check ( scripts/social_check.py ) confirms every ✓-marked account is still linked from its official site. Last drift check 2026-11-30: 23/23 official-site links still live. 
  X, LinkedIn, Facebook and Instagram block robots, so follower counts and post contents are not scraped here — links are curated, dated (verified 2026-09-25) and re-verified in the direction platforms can’t block: the SRO’s own website. 
  A handle vanishing from an official site is the cheapest early signal of a rebrand, a takeover or a quietly deleted account — it shows here as a ⚠ flag. 
  Spotted a new or dead handle? It’s a one-row fix in data/social.csv (CC BY 4.0).
@@ -2056,4 +2056,84 @@ Four, the one this register exists for. Murmu, addressing the microfinance SRO's
 12. https://srotrac.cashlessconsumer.in/blog/2026-11-09-srotrac-weekly-9.html
 13. https://srotrac.cashlessconsumer.in/social.html
 14. https://www.outlookmoney.com/banking/rbi-deputy-governor-flags-rising-microfinance-loan-rates-calls-for-fair-pricing
+
+
+
+## Blog post: 2026-11-30-srotrac-weekly-12 — https://srotrac.cashlessconsumer.in/blog/2026-11-30-srotrac-weekly-12.html
+---
+category: weekly
+title: "SROTrac Weekly #12: RBI sits the NBFC SROs down on 23 November; the AA's meter and its interoperability switch flip together on 1 December; a gold-loan federation with 51 members and an SRO ambition; IRDAI hands 2.18 lakh responses to a six-person panel; a quiet week on the walls"
+date: 2026-11-30
+summary: "On 23 November the RBI Governor met HFC and MFI chiefs alongside Sa-Dhan, MFIN and FIDC, and asked for fair recovery, better grievance redressal, CKYCR onboarding and board-level cyber oversight — with no press release before the meeting, which is why this edition reads the coverage and not the circular; FIDC made Dr Aneish Kumar its Co-CEO the same day and told Facebook it had completed a first year as SRO, which only works if the 3 October 2025 recognition is counted from announcement day; the Account Aggregator network's first rate card and its interoperability deadline now land on the same day, 1 December, after ReBIT pulled the interoperability cut-off forward a month; Sahamati's CEO puts the 13-month statement fetch at ₹8.64–9.60 before GST and promises a six-month review, while UFF's CEO asks for a broader consultation across ticket sizes; IRDAI's expert committee, constituted 23 November, must report on the insurance distribution 'recalibration' by 31 December; the gold-loan Federation of Gold Loan Companies says it will seek SRO status in the coming months with 51 members; NUCFDC's SRO application for urban co-operative banks, filed 17 April 2026, is still with RBI after queries; Sa-Dhan is piloting MF distribution through MFIs; and the register holds at 764 while FACE's 450+ claim from last week still has no public reconciliation."
+---
+
+# SROTrac Weekly #12
+
+_Week to 30 November 2026_
+
+## TL;DR
+
+- **The regulator met its SRO layer directly.** On 23 November, RBI Governor Sanjay Malhotra held two separate meetings in Mumbai — one with urban co-operative bank chiefs, one with MDs and CEOs of NBFCs, HFCs and MFIs, "along with representatives of industry bodies". Sa-Dhan, MFIN and FIDC were in the room; all four deputy governors attended. [1] The asks, per Moneycontrol's account: customers first, "quality service, effective grievance redressal and fair recovery practices", CKYCR on-boarding and record upkeep, and board-level oversight of cyber risk. [1]
+- **FIDC: new co-CEO, and a birthday that depends on when you start counting.** FIDC announced Dr Aneish Kumar, former BNY Mellon India MD and country head, as Co-Chief Executive Officer on 23 November. [2] Its post says FIDC is "an RBI-recognised Self-Regulatory Organisation for NBFCs"; some of FIDC's own promotional copy on Instagram has been saying it has "completed its first year as an SRO". [3] Recognition was announced 3 October 2025. [4] From 3 October 2025 to 30 November 2026 is 14 months, not 12.
+- **The AA's two December dates became one.** ReBIT, the RBI's technology subsidiary, emailed participants that the Account Aggregator interoperability deadline moves from 31 December 2026 to 1 December 2026 — the same day the network's first fee model switches on. [5] Sahamati's CEO BG Mahesh told Business Standard participants should have finished UAT and be rolling to production by then; Finarkein's Nikhil Kurhe said bank-side changes at larger institutions "are likely to take some more time". [5]
+- **The meter has a price now. The bill doesn't.** Sahamati's standard fee: ₹8.64–9.60 per account for 13 months of bank statements, ₹5.88–6.55 for seven months, before GST; two or three accounts for one applicant works out to roughly ₹23–34 with GST, and the fee sits on top of what lenders already pay TSPs for integration. [6] Sahamati says the model was built over three years by an Economic Model Committee, will be reviewed six months after launch, and its own share will fall if the organisation becomes highly profitable — a commitment it says was given to the regulator in writing. [6]
+- **The pushback is about ticket size, not the principle.** UFF CEO Jatinder Handoo told the same reporting that lenders may screen eight to ten applications to make one loan, and that a consultation across ticket sizes "could have produced a more balanced structure". [6] UFF is itself an SRO-FT, so the record now shows one fintech SRO arguing for a consultation process over another SRO's network fee.
+- **IRDAI parked the distribution fight with a panel.** A six-member expert committee chaired by Indu Bhushan (former founding CEO, Ayushman Bharat), with NCAER DG Suresh Goyal, former Oriental Insurance CMD A V Girija Kumar, former Howden India CEO Praveen Vashishta and former SBI Life MD & CEO Mahesh Kumar Sharma, and IRDAI Executive Director Ayyaj Tamboli as convener, was constituted on 23 November and must report by 31 December 2026. [7] [8] The consultation behind it drew about 218,000 responses from more than 13,000 respondents; reforms are currently expected to take effect 1 April 2027, subject to final regulations. [9]
+- **A gold-loan SRO is on the runway.** The Federation of Gold Loan Companies (FGLOC), launched 17 November in Kochi with 51 members, said it will approach RBI for SRO recognition "in the next few months" after it expands membership; its priorities are restoring priority-sector status for gold loans and rationalising the 12% Tier-I requirement. [10] [11] [12]
+- **NUCFDC's SRO file is still open.** The National Urban Co-operative Finance and Development Corporation applied for SRO recognition on 17 April 2026 after meeting the ₹300 crore paid-up capital condition; RBI has raised queries, NUCFDC has answered, and no timeline has been indicated. [13] If approved, it would be the first recognised SRO for urban co-operative banks.
+- **Sa-Dhan is selling mutual funds through MFIs.** Its CEO Jiji Mammen confirmed a pilot with AMFI to have microfinance lenders distribute mutual fund products, including daily or weekly contribution products aimed at low-income households — and said so with the risk named: "In the pursuit of additional income, if they start pushing products on borrowers, it could create problems." [14]
+- **The walls held.** No member wall moved in our daily captures this week. The register holds at **764** listed memberships across 18 SRO bodies / 4 regulators / 79 organisations in 2+ SROs / 2 SRO-FTs, and all 23 tracked official accounts remain linked from their SROs' own sites (checked 30 November). [15] The 450-claimed-versus-86-published gap at FACE from last week has no public reconciliation as of today. [16]
+
+## Roster & register changes
+
+**No movement on the walls.** Daily captures found no additions or exits on any of the ten published rosters: FACE 86, UFF 120, MFIN 74, FEDAI 108, Sahamati 110, FIMMDA 116 (the 8 May 2025 PDF), SRPA 18, AMFI 56, GI Council 49, Life Council 27. [15]
+
+**The roster the walls can't show: a new federation.** FGLOC is not in the register — it has no recognition and no published member wall — but its 51 members are the first count of the gold-loan sector as an organised body. [10] Muthoot Finance's executive vice-chairman put the gold-loan market at ₹19–20 lakh crore, with banks at ₹14–15 lakh crore and NBFCs near ₹4 lakh crore, and said FGLOC "represents more than 75% of the organised gold loan sector". [11] Those numbers are the speaker's, at the group's own launch; the register will carry FGLOC only if RBI accepts an application and publishes a recognition.
+
+**A roster that would change the count of regulators' SROs if it lands.** NUCFDC would be the first SRO for urban co-operative banks under the same omnibus framework. [13] The register has no UCB SRO today, and the calibration note matters: NUCFDC is the umbrella organisation RBI approved in August 2023 (final certificate 8 February 2024) on the express condition that it could seek SRO status only after meeting the ₹300 crore paid-up capital requirement. [13]
+
+## The SROs at work
+
+**RBI's 23 November double meeting.** The Governor's NBFC message was about consumers in language if not in instruments: "put customers first as they expand their businesses", "fair recovery practices", "effective grievance redressal", and — the one with a consumer benefit attached — use the Central KYC Records Registry for on-boarding "and keep customer records in the registry updated to improve customer convenience." [1] On the UCB side, the same message in a smaller room: governance, prudent lending with due regard to borrowers' repayment capacity, Mission SAKSHAM, and cyber risk "affects banks of every size". [1] No RBI press release for either meeting was public at the time of writing; the record here rests on Moneycontrol's 23 November report and the participants it names. [1]
+
+**FIDC's leadership and its date.** FIDC describes itself as the RBI-recognised SRO "for lending NBFCs and HFCs" and says its MD & CEO is Mr Ajeet Kumar Thakkar, with Dr Kumar joining as Co-CEO. [2] [17] What a register cares about is the date under the title: FIDC's recognition was announced on 3 October 2025; "completed its first year" is accurate only if that anniversary is read as 3 October 2026, and this week's copy is already two months past it. [3] [4] Announcement day is not necessarily certificate day — the same distinction the register makes for FACE, whose certificate date and announcement date both fell on 28 August 2024. [4]
+
+**Sahamati: the fee model, in its own numbers, before the switch.** ₹8.64–9.60 per 13-month statement, ₹5.88–6.55 per seven-month statement, excluding GST, payable by the financial information user per successful fetch and split between the data-providing bank, the AA and Sahamati. [6] The network's own figures, as carried by Business Standard: 17 AAs, 176 FIPs, more than 1,000 FIUs and over 295 million data shares a month. [5] The consumer rule has not moved — a customer cannot be charged for sharing their data through an AA — but the cost that the network's pricing has to absorb now has a published floor per account. [6] [9]
+
+**UFF: a roundtable with a partner, and an interest in the AA consultation.** UFF's 27 November Bengaluru roundtable with Signzy and EY, "The AI Trust Equation", drew "around 45 plus industry delegates" and was framed in its own post as the work of "an RBI-recognised SRO-FT". [18] On AA pricing, UFF's CEO is quoted making the case for a wider consultation — a legitimate SRO position, and a reminder that the consultation process is itself part of what these bodies are for. [6]
+
+**Sa-Dhan: distribution crosses the line from credit to investment.** AMFI, the mutual-fund association tracked here for context since 26 September, is the counterparty. [14] [19] The products described are built for low-income households (daily or weekly contribution), which is the version of this pilot that serves consumers; the version to watch is commission-driven shelf-pushing to existing borrowers, which the Sa-Dhan CEO himself flagged as the risk. [14]
+
+**IRDAI: the panel is the deadline.** The six-member expert committee has to clear 218,000 responses and a proposal to restructure commissions and expenses of management by 31 December 2026; the final regulations then go through IRDAI's own regulation-making process for public comments, with effectiveness "currently expected" 1 April 2027. [7] [9] The insurance councils — tracked by the register as statutory bodies under s.64C of the Insurance Act, 1938 — are not parties to this process; their members' distribution economics are, and the panel's terms explicitly cover agent incomes and smaller insurers. [7]
+
+## What it means for consumers
+
+- **If a lender uses CKYCR, make them keep it current.** RBI's ask to the NBFC layer is to on-board through the Central KYC Records Registry and keep records updated; if a lender asks you to re-submit KYC papers for a mundane service, the governor's instruction is a fair basis to ask why the registry copy wasn't used. [1]
+- **From 1 December, the AA costs the lender and not you — until it doesn't.** The published rates are lender-side; the network's rule is that you are not charged for sharing your own data through an AA. [6] What changes on 1 December is that the lender's cost of a statement fetch becomes visible and predictable, which is exactly the size of any new "documentation", "verification" or "digitisation" fee you should now ask about before accepting a quote.
+- **The interoperability date is 1 December, not 31 December.** If your bank or lender's AA connection was waiting on the year-end deadline, it is now due today, with UAT and production roll-out expected; the reporting suggests bank-side work at large institutions may lag. [5] A lender that cannot pull the consent they promised is a lender with a problem to explain — not an inconvenience you have to fix by handing over a net-banking password.
+- **Insurance distribution: the December 31 report is the thing to read.** The commission caps and expense limits proposed in September are not law; the panel's report and the subsequent exposure draft are. [7] [9] Until those texts exist, no seller can tell you that a product is cheaper "because of IRDAI's new rules".
+- **Gold loans are borrowing against a falling asset price.** FGLOC's own view is that the correction in gold prices is straining LTV ratios; that is the lenders' risk, and the consumer's version is the auction risk on pledged jewellery. [10] The 12%-versus-10% Tier-I argument is about the lender's safety buffer, not your interest rate; a lender that argues for a thinner buffer is asking for the right to grow faster on the same security.
+- **A microfinance lender offering a mutual fund is a distributor, not an advisor.** Sa-Dhan's pilot aims to teach borrowers to invest; the incentives in distribution are commissions. [14] If the pitch arrives on the same visit as a collection demand, treat the product as something you can say no to and still keep the loan on its existing terms.
+
+## Sources
+
+1. https://www.moneycontrol.com/news/india/rbi-governor-holds-separate-meetings-with-ucb-nbfc-representatives-14087482.html
+2. https://www.facebook.com/fidcindia/posts/fidc-announces-the-appointment-of-dr-aneish-kumar-as-co-chief-executive-officert/1994079146059995
+3. https://www.instagram.com/p/DgHYnoYAFTd
+4. https://srotrac.cashlessconsumer.in/activity.html
+5. https://www.business-standard.com/finance/news/cutoff-for-interoperability-in-account-aggregator-network-now-december-1-126112700907_1.html
+6. https://bfsi.eletsonline.com/sahamati-account-aggregator-fees
+7. https://www.business-standard.com/finance/insurance/irdai-forms-expert-panel-to-review-proposed-insurance-distribution-reforms-126112301262_1.html
+8. https://theprint.in/economy/exclusive-insurers-brokers-seek-changes-to-irdais-proposed-overhaul-of-distribution-framework/3110426
+9. https://www.moneycontrol.com/news/business/irdai-sets-up-expert-committee-to-review-distribution-reforms-assess-impact-on-agents-income-and-jobs-14087491.html
+10. https://money.rediff.com/news/market/fgloc-to-seek-rbi-sro-status-for-gold-loan-industry/58259620261117
+11. https://www.tradingview.com/news/moneycontrol:f7a9ace47094b:0-less-than-20-of-india-s-gold-market-tapped-says-muthoot-finance-s-george-alexander-muthoot
+12. https://m.economictimes.com/industry/banking/finance/banking/gold-loan-nbfcs-seek-lower-capital-requirements-and-risk-weights-call-for-level-playing-field-with-banks/amp_articleshow/135939995.cms
+13. https://bfsi.economictimes.indiatimes.com/articles/rbi-examining-nucfdcs-sro-application-for-urban-cooperative-banks/136176386
+14. https://www.financialexpress.com/money/mutual-funds-we-are-piloting-mutual-fund-distribution-through-mfis-sa-dhan-ceo-4378955/
+15. https://srotrac.cashlessconsumer.in/social.html
+16. https://srotrac.cashlessconsumer.in/blog/2026-11-23-srotrac-weekly-11.html
+17. https://www.instagram.com/p/DgFFQromCg4
+18. https://www.linkedin.com/posts/unifiedfintech_unifiedfintechforum-signzy-ey-activity-7532337164869808128-s6kl
+19. https://srotrac.cashlessconsumer.in/about.html
 
