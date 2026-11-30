@@ -116,6 +116,8 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
 
  Latest activity 
 
+ 2026-11-20 AMFI 
+ SEBI MII-governance consultation proposes an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd 
  2026-10-29 FACE 
  FACE published roster adds Rinncrest (85 to 86) 
  2026-10-20 MFIN 
@@ -126,8 +128,6 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
  UFF's published roster drops BSFG Finance (121 to 120) 
  2026-10-01 FACE 
  FACE releases Digital Personal Loans report (Q1 FY26-27) 
- 2026-09-30 FACE 
- FACE elects Hemant Gala (PhonePe) and Rajiv Naresh (Navi) as Member Directors 
 
  Full activity log → 
 
@@ -175,6 +175,10 @@ Regulatory timeline
  How RBI built the SRO system — frameworks, recognitions, and what each SRO did about it. 
 
  2026 
+
+ 2026-11-20 AMFI consultation 
+ SEBI MII-governance consultation proposes an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd 
+ Consultation paper on Strengthening the Governance of Market Infrastructure Institutions (20 Nov 2026, comments due 11 Dec) proposes a 12-year lifetime cap on MII MDs, cuts the PID age limit from 75 to 70 with a two-term limit, and gives the AMFI CEO an ex officio seat on the AMC Repo Clearing Ltd board - a statutory carve-out that would hard-wire the SRO's industry body into a clearing corporation's governance. SEBI PR 77/2026 (27 Nov) clarified the paper changes no 65-year MD age cap. 
 
  2026-10-29 FACE roster 
  FACE published roster adds Rinncrest (85 to 86) 
@@ -327,7 +331,7 @@ Regulatory timeline
 Activity log 
  Frameworks, recognitions, consultation responses, reports and announcements — dated and linked. 
 
- All announcement (5) consultation (2) framework (6) governance (3) partnership (1) recognition (9) report (2) roster (4) tool (1)
+ All announcement (5) consultation (3) framework (6) governance (3) partnership (1) recognition (9) report (2) roster (4) tool (1)
 
 
 ## social — https://srotrac.cashlessconsumer.in/social.html
@@ -1231,7 +1235,7 @@ SEBI · SRO register
  Captured from https://www.amfiindia.com/aboutamfi (Members tab) on 2026-09-26. Marketing rosters, not filings — see methodology . 
 
  Activity 
- No dated public activity captured yet. 
+ 2026-11-20 consultation SEBI MII-governance consultation proposes an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd 
 
  Social media 
  No official social media accounts tracked yet. 
