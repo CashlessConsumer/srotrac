@@ -8,6 +8,7 @@ pattern (plain HTML/CSS/JS, GitHub Pages).
 Usage: python3 scripts/site.py
 """
 import csv
+import hashlib
 import html
 import json
 import os
@@ -21,6 +22,36 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
+
+
+def _asset_hash(*names):
+    """Cache-bust token that changes only when the referenced assets change."""
+    h = hashlib.sha1()
+    for n in names:
+        try:
+            with open(os.path.join(ROOT, n), "rb") as f:
+                h.update(f.read())
+        except OSError:
+            h.update(n.encode())
+    return h.hexdigest()[:10]
+
+
+def _latest_data_date():
+    """Newest ISO date in activity.csv, clamped to today — a content-derived 'last modified'."""
+    latest = ""
+    try:
+        with open(os.path.join(DATA, "activity.csv"), newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                v = (row.get("date") or "").strip()[:10]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v) and v > latest:
+                    latest = v
+    except OSError:
+        pass
+    today = date.today().isoformat()
+    return min(latest or today, today)
+
+
+ASSET_V = _asset_hash("css/style.css", "js/main.js", "js/search.js")
 
 SROS = {
     "face": {
@@ -457,8 +488,7 @@ GENERIC_DESC = "Independent tracker of India's financial-sector self-regulatory 
 
 
 def page(title, active, body, extra_head="", desc=None):
-    import time
-    v = time.strftime("%Y%m%d%H%M")
+    v = ASSET_V
     # SRO dropdown: single menu holding the register
     is_sro = active.startswith(("sro-", "work-"))
     sro_rows = ""
@@ -1665,7 +1695,7 @@ def strip_html(h):
 def write_agent_files(members, outputs):
     """robots.txt, sitemap.xml, llms.txt, llms-full.txt (SEO/AEO/agent layer)."""
     root = ROOT
-    today = date.today().isoformat()
+    today = _latest_data_date()
 
     # --- robots.txt: everyone + AI crawlers explicitly allowed ---
     robots = "User-agent: *\nAllow: /\n\n"
@@ -1778,7 +1808,7 @@ Base URL: {BASE}
 SEARCH_STYLE = '<style>.search-page input{width:100%;font:inherit;font-size:1.15rem;padding:.6em .8em;border:1px solid #b9b9c4;background:#fff;border-radius:4px;margin:.6em 0 1em}.search-page input:focus{outline:2px solid #1d4ed8;outline-offset:1px}.ss-layer{margin:1.2em 0}.ss-layer h2{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#44454f;margin:0 0 .5em}.ss-count{font-family:monospace;background:#e3e6f8;border-radius:3px;padding:0 .4em;margin-left:.4em}.ss-hit{margin:.55em 0;display:flex;flex-direction:column}.ss-hit a{font-weight:600}.ss-desc{color:#44454f}.ss-snip{color:#5a5b66;font-size:.9em}.ss-mute{color:#5a5b66}</style>'
 PAGE_BODY = '<section class="wrap search-page"><h1>Search the stack</h1><p>One query across the sousveillance stack: rule-writers (RegTrac), rule-borrowers (SROTrac), rule-buyers (LobbyWatch). Press <kbd>/</kbd> to focus.</p><input id="stack-search-input" type="search" autocomplete="off" autofocus placeholder="e.g. UPI, NBFC, IBBI, revolving door, consultation"><div id="stack-search-status" aria-live="polite"></div><div id="stack-search-results"></div></section>'
 LAYER_CFG = '{"key":"regtrac","label":"RegTrac \\u2014 rule-writers","base":"https://regtrac.cashlessconsumer.in/"},{"key":"srotrac","label":"SROTrac \\u2014 rule-borrowers","base":"https://srotrac.cashlessconsumer.in/","self":true},{"key":"lobbywatch","label":"LobbyWatch \\u2014 rule-buyers","base":"https://lobbywatch.cashlessconsumer.in/"}'
-BUILD_TS = '202609270742'
+BUILD_TS = ASSET_V
 
 
 def main():

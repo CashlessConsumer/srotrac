@@ -43,7 +43,8 @@ Tracking India's fintech SROs (self-regulatory organisations) and their member r
 
 - All 15 pages: zero console/page errors; all assets 200.
 - Verified 2026-09-12 (FIMMDA add): 9 sro-cards, stats 9/642/71/2, FIMMDA register + work pages render (116 members, typeline 66 Bank · 19 Insurer · 11 SFB · 8 DFI), sitemap/llms include sro-fimmda + work-fimmda. Earlier E2E pass (2026-09-11): nav dropdown (hover/click/Escape-outside/keyboard focus-within), members search + SRO chips + MULTI, activity chips, per-SRO badge accents, mobile 390px no horizontal overflow, prefers-reduced-motion safe.
-- Conventions: css/js URLs are cache-busted per build (`?v=<UTC timestamp>` in `page()`); asset fixes must go through `scripts/site.py` (source of truth), then `python3 scripts/site.py && python3 scripts/bloggen.py`.
+- Conventions: css/js URLs are cache-busted by a content hash of `css/style.css`+`js/main.js`+`js/search.js` (2026-11-30; previously a per-minute UTC stamp, which made every rebuild dirty); asset fixes must go through `scripts/site.py` (source of truth), then `python3 scripts/site.py && python3 scripts/bloggen.py`.
+- **Deterministic builds (2026-11-30):** sitemap `lastmod` derives from the newest `data/activity.csv` date (clamped to today), feed `lastBuildDate` from the newest post, `docs/members.md` carries no build date, and `social_check.py` rewrites its JSON only when a verdict changes. An unchanged register rebuilds byte-identically, so `refresh.sh` can report NO-CHANGE truthfully. `refresh.sh` writes a gitignored `.last_refresh` marker that the freshness watchdog (`85e22e77`) reads instead of the deployed Last-Modified header.
 
 ## Design language (decision 2026-09-26, synchronised)
 

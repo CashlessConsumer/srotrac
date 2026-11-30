@@ -20,25 +20,26 @@ fetch "https://www.fidcindia.org.in"                        "$RAW/fidc_home.html
 fetch "https://www.sa-dhan.net"                             "$RAW/sadhan_home.html"     || { echo "FETCH FAIL sadhan home"; }
 fetch "https://sahamati.org.in"                             "$RAW/sahamati_home.html"   || { echo "FETCH FAIL sahamati home"; }
 fetch "https://www.fimmda.org"                              "$RAW/fimmda_home.html"     || { echo "FETCH FAIL fimmda home"; }
-# homepage snapshots backing the social-presence drift check (failures non-fatal:
-# a stale snapshot keeps the previous handle, the check just skips a beat)
-fetch "https://www.fidcindia.org.in"                        "$RAW/fidc_home.html"       || { echo "FETCH FAIL fidc home"; }
-fetch "https://www.sa-dhan.net"                             "$RAW/sadhan_home.html"     || { echo "FETCH FAIL sadhan home"; }
-fetch "https://sahamati.org.in"                             "$RAW/sahamati_home.html"   || { echo "FETCH FAIL sahamati home"; }
-fetch "https://www.fimmda.org"                              "$RAW/fimmda_home.html"     || { echo "FETCH FAIL fimmda home"; }
 
-python3 scripts/build.py  || exit 1
-python3 scripts/site.py   || exit 1
-python3 scripts/bloggen.py || exit 1
-python3 scripts/social_check.py || echo "SOCIAL CHECK FAIL (non-fatal)"
-python3 scripts/social_check.py || echo "SOCIAL CHECK FAIL (non-fatal)"
+# The fimmda/fidc/sadhan/sahamati homepages fetched above also back the
+# social-presence drift check — one fetch serves both purposes.
+
+# /usr/local/bin/python3 has duckdb; the linuxbrew python3 on PATH does not.
+PY=/usr/local/bin/python3; [ -x "$PY" ] || PY=python3
+$PY scripts/build.py  || exit 1
+$PY scripts/site.py   || exit 1
+$PY scripts/bloggen.py || exit 1
+$PY scripts/social_check.py || echo "SOCIAL CHECK FAIL (non-fatal)"
 
 if [ -n "$(git status --porcelain -- data docs ':(exclude)data/raw' blog *.html css js)" ]; then
   git add -A
   git -c user.name="SROTrac bot" -c user.email="cashlessconsumerin@gmail.com" \
     commit -q -m "Daily refresh $(date -u +%F-%H%M) UTC — source re-fetch + rebuild"
-  git push -q origin main && echo "PUSHED: changes found and deployed"
+  git pull --rebase -q origin main && git push -q origin main && echo "PUSHED: changes found and deployed"
 else
   echo "NO-CHANGE: rosters and content unchanged"
 fi
+# Local run marker (gitignored) — the freshness watchdog reads this instead of
+# the Last-Modified header, which only reflects the last deploy.
+date -u +%Y-%m-%dT%H:%M:%SZ > .last_refresh
 [ "$FAILED" = "0" ] && echo "REFRESH OK" || echo "REFRESH DONE (with fetch failures)"

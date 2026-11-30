@@ -73,8 +73,19 @@ def main():
         "still_linked": present,
         "missing_from_site": missing,
     }
-    with open(os.path.join(DATA, "social_check.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2)
+    path = os.path.join(DATA, "social_check.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            prev = json.load(f)
+    except (OSError, ValueError):
+        prev = {}
+    # Rewrite only when a verdict changed. Stamping today's date into an unchanged
+    # file made every rebuild look like a content change.
+    if {k: v for k, v in out.items() if k != "checked"} != {k: v for k, v in prev.items() if k != "checked"}:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(out, f, indent=2)
+    else:
+        out["checked"] = prev.get("checked", out["checked"])
     print(f"social check {out['checked']}: {present}/{checked} official-site links still present"
           + (f" — MISSING: {', '.join(missing)}" if missing else ""))
 

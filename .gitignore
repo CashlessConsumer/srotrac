@@ -2,3 +2,6 @@
 *.duckdb.wal
 __pycache__/
 _site/
+
+# written by scripts/refresh.sh — local run marker for the freshness watchdog
+.last_refresh
