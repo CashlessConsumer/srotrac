@@ -11,7 +11,7 @@ Base URL: https://srotrac.cashlessconsumer.in
 - [SRPA](https://srotrac.cashlessconsumer.in/sro-srpa.html): Self-Regulated PSO Association — RBI recognition 2025-11-11; 18 listed members.
 - [MFIN](https://srotrac.cashlessconsumer.in/sro-mfin.html): Microfinance Institutions Network — RBI recognition 2014-06-16; 74 listed members.
 - [Sa-Dhan](https://srotrac.cashlessconsumer.in/sro-sadhan.html): Sa-Dhan (Association of Community Development Finance Institutions) — RBI recognition 2015-03-11; no published roster.
-- [FEDAI](https://srotrac.cashlessconsumer.in/sro-fedai.html): Foreign Exchange Dealers' Association of India — RBI recognition 2026-01-14; 108 listed members.
+- [FEDAI](https://srotrac.cashlessconsumer.in/sro-fedai.html): Foreign Exchange Dealers' Association of India — RBI recognition 2026-01-14; 120 listed members.
 - [Sahamati](https://srotrac.cashlessconsumer.in/sro-sahamati.html): Sahamati — RBI recognition 2026-06-05; 110 listed members.
 - [FIMMDA](https://srotrac.cashlessconsumer.in/sro-fimmda.html): Fixed Income Money Market and Derivatives Association of India — RBI recognition 2025-05-07; 116 listed members.
 - [BASL](https://srotrac.cashlessconsumer.in/sro-basl.html): BSE Administration and Supervision Ltd — RBI recognition 2021-06-01; no published roster.

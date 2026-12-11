@@ -14,7 +14,7 @@ India's recognised self-regulatory organisations across four financial regulator
 | FIDC | nbfc | related | not published |
 | MFIN | microfinance | active | 74 |
 | Sa-Dhan | microfinance | active | not published |
-| FEDAI | forex | active | 108 |
+| FEDAI | forex | active | 120 |
 | Sahamati | account aggregator / open finance | active | 110 |
 | FIMMDA | financial markets (fixed income / money market / derivatives) | active | 116 |
 | BASL | investment advisers (IAASB) + research analysts (RAASB) | active | not published |
@@ -427,7 +427,7 @@ India's recognised self-regulatory organisations across four financial regulator
 | 73 | Aviral Finance | http://www.aviralfinance.com/ | member |
 | 74 | Piramal Enterprises | http://www.piramalfinance.com | member |
 
-## FEDAI — 108 members
+## FEDAI — 120 members
 
 | # | Member | Website | Type |
 |---|--------|---------|------|
@@ -520,25 +520,37 @@ India's recognised self-regulatory organisations across four financial regulator
 | 87 | Bassein Catholic Cooperative Bank Ltd |  | member |
 | 88 | Bombay Mercantile Co-operative Bank Limited |  | member |
 | 89 | Bharat Co-operative Bank (Mumbai) Ltd |  | member |
-| 90 | Export-Import Bank of India |  | member |
-| 91 | Goldman Sachs (India) Capital Markets Pvt. Ltd |  | member |
-| 92 | ICICI Securities Primary Dealership Limited |  | member |
-| 93 | IFCI Limited |  | member |
-| 94 | Morgan Stanley India Primary Dealer Private Limited |  | member |
-| 95 | NKGSB Co-operative Bank Limited |  | member |
-| 96 | Nomura Fixed Income Securities Pvt Ltd |  | member |
-| 97 | PNB Gilts Limited |  | member |
-| 98 | Punjab and Maharashtra Co-operative Bank Limited |  | member |
-| 99 | Small Industries Development Bank of India |  | member |
-| 100 | SVC Co-operative Bank Limited&nbsp; |  | member |
-| 101 | The Ahmedabad Mercantile Co-op. Bank Limited - &quot;Surrender of AD Category I License is under Process&quot; |  | member |
-| 102 | The Clearing Corporation of India Ltd |  | member |
-| 103 | The Cosmos Co-operative Bank Limited |  | member |
-| 104 | The Kalupur Commercial Co-operative Bank Limited |  | member |
-| 105 | The Maharashtra State Co-operative Bank Limited |  | member |
-| 106 | The Saraswat Co-operative Bank Limited |  | member |
-| 107 | Thomas Cook (India) Limited |  | member |
-| 108 | TJSB Sahakari Bank Limited |  | member |
+| 90 | Ebixcash World Money Limited |  | member |
+| 91 | Export-Import Bank of India |  | member |
+| 92 | FRR Forex Pvt. Ltd. |  | member |
+| 93 | Gilpin Travel Management Private Limited |  | member |
+| 94 | Goldman Sachs (India) Capital Markets Pvt. Ltd |  | member |
+| 95 | ICICI Securities Primary Dealership Limited |  | member |
+| 96 | IFCI Limited |  | member |
+| 97 | Indel Money Limited |  | member |
+| 98 | Kanji Forex Private Limited |  | member |
+| 99 | Morgan Stanley India Primary Dealer Private Limited |  | member |
+| 100 | NKGSB Co-operative Bank Limited |  | member |
+| 101 | Nomura Fixed Income Securities Pvt Ltd |  | member |
+| 102 | Orient Exchange and Financial Services |  | member |
+| 103 | PNB Gilts Limited |  | member |
+| 104 | Punjab and Maharashtra Co-operative Bank Limited |  | member |
+| 105 | Prithvi Exchange (India) Limited |  | member |
+| 106 | R R Sen and Bros Pvt. Ltd. |  | member |
+| 107 | Small Industries Development Bank of India |  | member |
+| 108 | SVC Co-operative Bank Limited&nbsp; |  | member |
+| 109 | The Ahmedabad Mercantile Co-op. Bank Limited - &quot;Surrender of AD Category I License is under Process&quot; |  | member |
+| 110 | The Clearing Corporation of India Ltd |  | member |
+| 111 | The Cosmos Co-operative Bank Limited |  | member |
+| 112 | The Kalupur Commercial Co-operative Bank Limited |  | member |
+| 113 | The Maharashtra State Co-operative Bank Limited |  | member |
+| 114 | The Saraswat Co-operative Bank Limited |  | member |
+| 115 | Thomas Cook (India) Limited |  | member |
+| 116 | TJSB Sahakari Bank Limited |  | member |
+| 117 | Transcorp International Limited |  | member |
+| 118 | Vaho Forex Pvt Ltd |  | member |
+| 119 | Wizzmoni Financial Services Ltd. |  | member |
+| 120 | WSFX Global Pay Limited |  | member |
 
 ## Sahamati — 110 members
 
