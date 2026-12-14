@@ -116,18 +116,18 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
 
  Latest activity 
 
+ 2026-12-08 FEDAI 
+ FEDAI admitted 12 Authorised Dealer Category-II banks as members at its 8 December board meeting 
+ 2026-12-08 MFIN 
+ RBI drafts loan-rate disclosure rules under which SROs must publish each member's microfinance rates 
+ 2026-12-08 LI Council 
+ IRDAI's expert panel on insurance distribution stays due 31 December; a second panel on agent training is set up 
+ 2026-12-03 FEDAI 
+ RBI: AD-I banks must publish a standard FX/cross-border disclosure table linked from their homepage; FEDAI hosts the links 
+ 2026-12-02 FIMMDA 
+ FIMMDA hosted RBI Deputy Governor Rohit Jain at FIMMDA Connect on 1 Dec as it completed its first year as an SRO 
  2026-11-20 AMFI 
  SEBI MII-governance consultation proposes an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd 
- 2026-10-29 FACE 
- FACE published roster adds Rinncrest (85 to 86) 
- 2026-10-20 MFIN 
- MFIN member wall drops ten names (84 to 74) after page redesign 
- 2026-10-01 FACE 
- FACE elects Hemant Gala and Rajiv Naresh to Board as Member Directors 
- 2026-10-01 UFF 
- UFF's published roster drops BSFG Finance (121 to 120) 
- 2026-10-01 FACE 
- FACE releases Digital Personal Loans report (Q1 FY26-27) 
 
  Full activity log → 
 
@@ -175,6 +175,26 @@ Regulatory timeline
  How RBI built the SRO system — frameworks, recognitions, and what each SRO did about it. 
 
  2026 
+
+ 2026-12-08 FEDAI roster 
+ FEDAI admitted 12 Authorised Dealer Category-II banks as members at its 8 December board meeting 
+ AR Circular No. 04/2026 (8 Dec 2026) names Ebixcash World Money, WSFX Global Pay, Wizzmoni, Prithvi Exchange, Kanji Forex, Gilpin Travel, Vaho Forex, Orient Exchange, Indel Money, R R Sen and Bros, FRR Forex and Transcorp International as members 179-190 on a board decision of 8 Dec. FEDAI's member page footer reads 'Total Members (as of December 2026): 112' for its AD-I table; the register builds 120 rows, the 12 AD-II pairs among the 90 rows of FEDAI's FX tracker adding 12. 28 of the AD-I members with no row on the FX tracker are IB-licensed banks or AD-II forex houses outside RBI's AD-I disclosure mandate; the tracker carries five links for each of its 90 banks. 
+
+ 2026-12-08 MFIN consultation 
+ RBI drafts loan-rate disclosure rules under which SROs must publish each member's microfinance rates 
+ Press Release 2026-2027/1672 (8 Dec 2026): the commercial-bank draft requires monthly disclosure by the 7th of the following month of min/max/weighted-average rates and APR per loan category, in force 1 April 2027; comments close 29 Dec 2026. The microfinance paragraphs require banks to furnish min/max/weighted-average rates for the previous quarter to their SRO/industry association, which must publish each member's figures. 
+
+ 2026-12-08 LI Council consultation 
+ IRDAI's expert panel on insurance distribution stays due 31 December; a second panel on agent training is set up 
+ Six-member Indu Bhushan committee reviewing about 2.15 lakh responses is expected to report by 31 Dec 2026; IRDAI office order IRDAI/INT/ORD/MISC/166/12/2026 (8 Dec 2026) sets up a seven-member committee under Member (Distribution) Girija Subramanian on training, examination and certification, with initial recommendations within 30 days and a detailed roadmap within 15 more. 
+
+ 2026-12-03 FEDAI policy 
+ RBI: AD-I banks must publish a standard FX/cross-border disclosure table linked from their homepage; FEDAI hosts the links 
+ Press Release 2026-2027/1633 (3 Dec 2026) advises every AD-I bank to disclose documents, charges, processing time, approving authority and appeal authority per service in one table, prominently linked from its homepage and kept complete at all times; FEDAI hosts the bank links under 'FX Policies & Charges of Banks'. 
+
+ 2026-12-02 FIMMDA governance 
+ FIMMDA hosted RBI Deputy Governor Rohit Jain at FIMMDA Connect on 1 Dec as it completed its first year as an SRO 
+ Speech published 2 Dec 2026 on RBI's site: Jain congratulated FIMMDA on its first year as a recognised SRO (recognised May 2025) and named a newly constituted Technical Consultative Committee on Financial Markets as an RBI engagement channel. Government securities stock more than sixfold since 2011, state securities more than twelvefold, corporate bonds nearly sevenfold; weighted average maturity of central govt paper issued up from about 12 to nearly 19 years; over 60% of secondary trading this year in the 7-10 year segment. 
 
  2026-11-20 AMFI consultation 
  SEBI MII-governance consultation proposes an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd 
@@ -331,7 +351,7 @@ Regulatory timeline
 Activity log 
  Frameworks, recognitions, consultation responses, reports and announcements — dated and linked. 
 
- All announcement (5) consultation (3) framework (6) governance (3) partnership (1) recognition (9) report (2) roster (4) tool (1)
+ All announcement (5) consultation (5) framework (6) governance (4) partnership (1) policy (1) recognition (9) report (2) roster (5) tool (1)
 
 
 ## social — https://srotrac.cashlessconsumer.in/social.html
@@ -454,7 +474,7 @@ About SROTrac
  Recognition ≠ effectiveness. An SRO can be fully compliant on paper and still never discipline a member. This tracker will log enforcement actions as they surface. 
 
  FAQ 
- Which SROs does India have? The Reserve Bank of India has recognised nine self-regulatory organisations: FACE and UFF for fintech (SRO-FT framework), FIDC for NBFCs, SRPA for payment system operators, MFIN and Sa-Dhan for microfinance lenders, FEDAI for authorised dealers in foreign exchange, Sahamati for the account aggregator ecosystem, and FIMMDA for the fixed income, money market and derivatives markets. Does SROTrac cover SEBI or IRDAI industry bodies? Yes. Since 26 September 2026 the register covers 18 bodies across four regulators: RBI's nine recognised SROs, SEBI's BASL and AIBI, the IRDAI statutory Life and General Insurance Councils, and IBBI's three insolvency professional agencies. AMFI and ANMI sit outside recognition and are tracked for context: AMFI is the mutual-fund industry association, ANMI has sought recognition as a stockbrokers' SRO since 1998. Is SROTrac affiliated with the RBI or any SRO? No. SROTrac is an independent project by CashlessConsumer, a consumer collective. It uses only publicly available sources: SRO websites, RBI press releases and dated news reports. Is Sahamati recognised by the RBI? Yes. RBI recognised Sahamati as the SRO for the account aggregator (AA) ecosystem on 5 June 2026. Before recognition, Sahamati spent five years as the AA ecosystem's non-profit standards body (spun out of iSPIRT's work). Its directory lists 110 regulated entities across AAs, FIPs, FIUs and TSPs. How many members do the SROs have? As of the latest capture: FACE 86, UFF 120, SRPA 18, MFIN 74, FEDAI 108, Sahamati 110, FIMMDA 116, AMFI 56, GI Council 49 and LI Council 27 listed members — 764 rows across the 18 tracked bodies. FIDC, Sa-Dhan, BASL, AIBI and the three IBBI IPAs publish no public roster. Counts are floors, not filings: SRO member pages are marketing pages. Can I reuse the data? Yes. Data is licensed CC BY 4.0 — copy, remix and republish with attribution to SROTrac / CashlessConsumer. The CSVs are linked on the members page and in the GitHub repo. 
+ Which SROs does India have? The Reserve Bank of India has recognised nine self-regulatory organisations: FACE and UFF for fintech (SRO-FT framework), FIDC for NBFCs, SRPA for payment system operators, MFIN and Sa-Dhan for microfinance lenders, FEDAI for authorised dealers in foreign exchange, Sahamati for the account aggregator ecosystem, and FIMMDA for the fixed income, money market and derivatives markets. Does SROTrac cover SEBI or IRDAI industry bodies? Yes. Since 26 September 2026 the register covers 18 bodies across four regulators: RBI's nine recognised SROs, SEBI's BASL and AIBI, the IRDAI statutory Life and General Insurance Councils, and IBBI's three insolvency professional agencies. AMFI and ANMI sit outside recognition and are tracked for context: AMFI is the mutual-fund industry association, ANMI has sought recognition as a stockbrokers' SRO since 1998. Is SROTrac affiliated with the RBI or any SRO? No. SROTrac is an independent project by CashlessConsumer, a consumer collective. It uses only publicly available sources: SRO websites, RBI press releases and dated news reports. Is Sahamati recognised by the RBI? Yes. RBI recognised Sahamati as the SRO for the account aggregator (AA) ecosystem on 5 June 2026. Before recognition, Sahamati spent five years as the AA ecosystem's non-profit standards body (spun out of iSPIRT's work). Its directory lists 110 regulated entities across AAs, FIPs, FIUs and TSPs. How many members do the SROs have? As of the latest capture: FACE 86, UFF 120, SRPA 18, MFIN 74, FEDAI 120, Sahamati 110, FIMMDA 116, AMFI 56, GI Council 49 and LI Council 27 listed members — 776 rows across the 18 tracked bodies. FIDC, Sa-Dhan, BASL, AIBI and the three IBBI IPAs publish no public roster. Counts are floors, not filings: SRO member pages are marketing pages. Can I reuse the data? Yes. Data is licensed CC BY 4.0 — copy, remix and republish with attribution to SROTrac / CashlessConsumer. The CSVs are linked on the members page and in the GitHub repo. 
 
  License & reuse 
  Code: MIT. Data: CC BY 4.0 — copy, remix and republish with attribution to SROTrac / CashlessConsumer. 
@@ -679,7 +699,7 @@ RBI · SRO register
  Captured from https://mfinindia.org/members on 2026-09-10. Marketing rosters, not filings — see methodology . 
 
  Activity 
- 2026-10-20 roster MFIN member wall drops ten names (84 to 74) after page redesign 2014-06-16 recognition MFIN becomes India's first SRO for NBFC-MFIs 
+ 2026-12-08 consultation RBI drafts loan-rate disclosure rules under which SROs must publish each member's microfinance rates 2026-10-20 roster MFIN member wall drops ten names (84 to 74) after page redesign 2014-06-16 recognition MFIN becomes India's first SRO for NBFC-MFIs 
 
  Social media 
  X (Twitter) ✓ @mfin_india LinkedIn ✓ company/microfinance-institutions-network YouTube ✓ UCsFL4uW_vTucJ13Xgg0AuWg Facebook ✓ mfinindia.org 
@@ -772,7 +792,7 @@ RBI · SRO register
  Captured from https://www.fedai.org.in/InnerPageContent.aspx?Cid=2&SCid=1&SSCid=0 on 2026-09-10. Marketing rosters, not filings — see methodology . 
 
  Activity 
- 2026-01-14 recognition FEDAI recognised as SRO for all Authorised Dealers 
+ 2026-12-08 roster FEDAI admitted 12 Authorised Dealer Category-II banks as members at its 8 December board meeting 2026-12-03 policy RBI: AD-I banks must publish a standard FX/cross-border disclosure table linked from their homepage; FEDAI hosts the links 2026-01-14 recognition FEDAI recognised as SRO for all Authorised Dealers 
 
  Social media 
  X (Twitter) ✎ @FEDAI1958 LinkedIn ✓ company/foreign-exchange-dealers-association-of-india YouTube ✎ UCORwbefpjQ922snbL7zIl2w 
@@ -866,7 +886,7 @@ RBI · SRO register
  Captured from https://www.fimmda.org/UploadPopupPageFiles/MembersList_8May2025.pdf on 2026-09-10. Marketing rosters, not filings — see methodology . 
 
  Activity 
- 2026-09-01 governance FIMMDA constitutes a Disciplinary Committee of the Board 2025-05-08 roster FIMMDA publishes List of Current Members (116 institutions) 2025-05-07 recognition FIMMDA recognised as RBI's first SRO in financial markets 
+ 2026-12-02 governance FIMMDA hosted RBI Deputy Governor Rohit Jain at FIMMDA Connect on 1 Dec as it completed its first year as an SRO 2026-09-01 governance FIMMDA constitutes a Disciplinary Committee of the Board 2025-05-08 roster FIMMDA publishes List of Current Members (116 institutions) 2025-05-07 recognition FIMMDA recognised as RBI's first SRO in financial markets 
 
  Social media 
  LinkedIn ✎ company/fimmda 
@@ -1004,7 +1024,7 @@ IRDAI · SRO register
  Captured from http://www.lifeinscouncil.org/consumers/ListOfCompanies on 2026-09-26. Marketing rosters, not filings — see methodology . 
 
  Activity 
- No dated public activity captured yet. 
+ 2026-12-08 consultation IRDAI's expert panel on insurance distribution stays due 31 December; a second panel on agent training is set up 
 
  Social media 
  No official social media accounts tracked yet. 
