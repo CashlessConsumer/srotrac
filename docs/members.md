@@ -10,7 +10,7 @@ India's recognised self-regulatory organisations across four financial regulator
 |-----|--------|--------|------------------|
 | FACE | fintech | active | 86 |
 | UFF | fintech | active | 120 |
-| SRPA | pso | related | 18 |
+| SRPA | pso | related | 0 |
 | FIDC | nbfc | related | not published |
 | MFIN | microfinance | active | 74 |
 | Sa-Dhan | microfinance | active | not published |
@@ -46,7 +46,6 @@ India's recognised self-regulatory organisations across four financial regulator
 - Branch — FACE, UFF
 - Bureau — FACE, UFF
 - CADRE — FACE, UFF
-- CRED — SRPA, UFF
 - Canara Bank — FEDAI, FIMMDA
 - Central Bank of India — FEDAI, FIMMDA
 - CreditAccess Life Insurance Limited — LI Council, Sahamati
@@ -75,25 +74,22 @@ India's recognised self-regulatory organisations across four financial regulator
 - Life Insurance Corporation of India — FIMMDA, LI Council
 - Light Microfinance — MFIN, UFF
 - Mizuho Bank Limited — FEDAI, FIMMDA
-- MobiKwik — FACE, SRPA, UFF
+- MobiKwik — FACE, UFF
 - Moneyview — FACE, UFF
 - NABARD — FIMMDA, Sahamati
 - Northern Arc — FACE, UFF
 - Paisabazaar — FACE, UFF
 - Paytm — FACE, UFF
 - Perfios — FACE, UFF
-- PhonePe — FACE, SRPA
 - Progcap — FACE, UFF
 - Punjab National Bank — FEDAI, FIMMDA, Sahamati
 - Qatar National Bank (Q.P.S.C.) — FEDAI, FIMMDA
 - RBL Bank — FIMMDA, MFIN, UFF
-- Razorpay — FACE, SRPA
 - Revfin — FACE, UFF
 - SBI Life Insurance Company Limited — FIMMDA, LI Council
 - SBI Mutual Fund — AMFI, Sahamati
 - Saafe — FACE, UFF
 - Small Industries Development Bank of India — FEDAI, Sahamati
-- Spice Money — SRPA, UFF
 - Standard Chartered Bank — FEDAI, FIMMDA
 - State Bank of India — FEDAI, FIMMDA
 - The Clearing Corporation of India Ltd — FEDAI, FIMMDA
@@ -324,29 +320,6 @@ India's recognised self-regulatory organisations across four financial regulator
 | 118 | LexisNexis Risk | http://lexisnexisrisk.com/ | associate |
 | 119 | TeleSign | https://www.telesign.com/ | associate |
 | 120 | GetVantage | https://getvantage.co/ | member |
-
-## SRPA — 18 members
-
-| # | Member | Website | Type |
-|---|--------|---------|------|
-| 1 | BillDesk | https://www.billdesk.com | member |
-| 2 | CRED | https://cred.club | member |
-| 3 | Euronet | https://www.euronetworldwide.com | member |
-| 4 | Infibeam Avenues | https://www.infibeam.com | member |
-| 5 | In-Solutions Global (ISG) | https://insolutionsglobal.com | member |
-| 6 | MobiKwik | https://www.mobikwik.com | member |
-| 7 | Mswipe | https://www.mswipe.com | member |
-| 8 | Concerto Software & Systems |  | member |
-| 9 | Open | https://open.money | member |
-| 10 | OxyMoney | https://www.oxymoney.com | member |
-| 11 | PayGlocal | https://payglocal.com | member |
-| 12 | PayWorld | https://www.payworldindia.com | member |
-| 13 | PhonePe | https://www.phonepe.com | member |
-| 14 | Razorpay | https://razorpay.com | member |
-| 15 | SabPaisa | https://sabpaisa.com | member |
-| 16 | Spice Money | https://www.spicemoney.com | member |
-| 17 | Unimoni | https://www.unimoni.com | member |
-| 18 | Zokudo | https://www.zokudo.com | member |
 
 ## MFIN — 74 members
 
