@@ -1,11 +1,6 @@
 {
   "checked": "2026-12-17",
   "official_site_accounts": 23,
-  "still_linked": 19,
-  "missing_from_site": [
-    "face:x:@FACEOfIndiaOrg",
-    "face:linkedin:company/faceofindiaorg",
-    "face:facebook:FACEOfIndiaOrgg",
-    "face:instagram:faceofindiaorg"
-  ]
+  "still_linked": 23,
+  "missing_from_site": []
 }

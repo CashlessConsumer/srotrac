@@ -13,8 +13,8 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
 
  18 SROs tracked 
  4 regulators 
- 672 listed member orgs 
- 52 in 2+ SROs 
+ 758 listed member orgs 
+ 75 in 2+ SROs 
  2 fintech SRO-FTs 
 
  The register 
@@ -23,7 +23,7 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
  Active SRO-FT 
  Fintech Association for Consumer Empowerment 
  Fintech / digital lending 
- RBI · 2024-08-28 · 0 members 
+ RBI · 2024-08-28 · 86 members 
 
  Active SRO-FT (recognised at GFF 2026) 
  Unified Fintech Forum 
@@ -140,16 +140,16 @@ Register of India’s financial-sector self-regulatory organisations · RBI · S
 
 ## members — https://srotrac.cashlessconsumer.in/members.html
 All members 
- 615 organisations across the thirteen published rosters (FIDC, Sa-Dhan, BASL, AIBI and the three insolvency agencies publish none). One row per organisation — SRO badges show every register it appears in. Filter by SRO, entity type, or search by name. Cross-SRO membership overlap is below the table . 
+ 678 organisations across the thirteen published rosters (FIDC, Sa-Dhan, BASL, AIBI and the three insolvency agencies publish none). One row per organisation — SRO badges show every register it appears in. Filter by SRO, entity type, or search by name. Cross-SRO membership overlap is below the table . 
 
  SRO 
  All 
- UFF MFIN FEDAI Sahamati FIMMDA LI Council GI Council AMFI 
+ FACE UFF MFIN FEDAI Sahamati FIMMDA LI Council GI Council AMFI 
  In 2+ SROs 
 
  Type 
  All 
- Bank (130) NBFC (95) Insurer (88) AMC / Mutual Fund (59) Fintech / LSP (43) Tech / TSP (33) Other / Services (29) NBFC-MFI (27) Small Finance Bank (24) Investments / Wealth (17) Payments / PSO (13) Cooperative Bank (10) Development FI (10) Account Aggregator (9) Primary Dealer (9) Securities Broker (8) Housing Finance (3) Payments Bank (3) Credit Bureau (2) Market Infrastructure (2) Forex / Remittance (1) 
+ Bank (130) NBFC (102) Insurer (88) Fintech / LSP (71) AMC / Mutual Fund (59) Tech / TSP (45) Other / Services (31) NBFC-MFI (27) Small Finance Bank (24) Payments / PSO (22) Investments / Wealth (19) Account Aggregator (11) Cooperative Bank (10) Development FI (10) Primary Dealer (9) Securities Broker (8) Credit Bureau (3) Housing Finance (3) Payments Bank (3) Market Infrastructure (2) Forex / Remittance (1) 
 
  Organisation Entity type SROs Website 
 
@@ -158,11 +158,11 @@ All members
  Shared members matrix 
  Each cell counts organisations registered with both the row and column SRO. Click a cell to open those organisations in the members table. 
 
- FACE UFF FIDC SRPA MFIN Sa-Dhan FEDAI Sahamati FIMMDA BASL AIBI LI Council GI Council IIIPI ICSI IIP IPA ICMAI AMFI ANMI FACE 0 · · · · · · · · · · · · · · · · · UFF · 120 · · 2 · 1 1 2 · · · · · · · · · FIDC · · 0 · · · · · · · · · · · · · · · SRPA · · · 0 · · · · · · · · · · · · · · MFIN · 2 · · 74 · · 1 6 · · · · · · · · · Sa-Dhan · · · · · 0 · · · · · · · · · · · · FEDAI · 1 · · · · 120 8 27 · · · · · · · · · Sahamati · 1 · · 1 · 8 110 7 · · 2 1 · · · 2 · FIMMDA · 2 · · 6 · 27 7 116 · · 3 · · · · · · BASL · · · · · · · · · 0 · · · · · · · · AIBI · · · · · · · · · · 0 · · · · · · · LI Council · · · · · · · 2 3 · · 27 · · · · · · GI Council · · · · · · · 1 · · · · 49 · · · · · IIIPI · · · · · · · · · · · · · 0 · · · · ICSI IIP · · · · · · · · · · · · · · 0 · · · IPA ICMAI · · · · · · · · · · · · · · · 0 · · AMFI · · · · · · · 2 · · · · · · · · 56 · ANMI · · · · · · · · · · · · · · · · · 0 
+ FACE UFF FIDC SRPA MFIN Sa-Dhan FEDAI Sahamati FIMMDA BASL AIBI LI Council GI Council IIIPI ICSI IIP IPA ICMAI AMFI ANMI FACE 86 23 · · · · · · · · · · · · · · · · UFF 23 120 · · 2 · 1 1 2 · · · · · · · · · FIDC · · 0 · · · · · · · · · · · · · · · SRPA · · · 0 · · · · · · · · · · · · · · MFIN · 2 · · 74 · · 1 6 · · · · · · · · · Sa-Dhan · · · · · 0 · · · · · · · · · · · · FEDAI · 1 · · · · 120 8 27 · · · · · · · · · Sahamati · 1 · · 1 · 8 110 7 · · 2 1 · · · 2 · FIMMDA · 2 · · 6 · 27 7 116 · · 3 · · · · · · BASL · · · · · · · · · 0 · · · · · · · · AIBI · · · · · · · · · · 0 · · · · · · · LI Council · · · · · · · 2 3 · · 27 · · · · · · GI Council · · · · · · · 1 · · · · 49 · · · · · IIIPI · · · · · · · · · · · · · 0 · · · · ICSI IIP · · · · · · · · · · · · · · 0 · · · IPA ICMAI · · · · · · · · · · · · · · · 0 · · AMFI · · · · · · · 2 · · · · · · · · 56 · ANMI · · · · · · · · · · · · · · · · · 0 
 
- Organisations in 2+ SROs (52) 
+ Organisations in 2+ SROs (75) 
 
- Organisation Type SROs Aditya Birla Health Insurance Co Ltd Insurer Sahamati RBI AU Small Finance Bank Limited Small Finance Bank FEDAI Sahamati FIMMDA Axis Bank Limited Bank Sahamati FIMMDA Axis Mutual Fund AMC / Mutual Fund Sahamati AMFI Bajaj Life Insurance Limited Insurer Sahamati RBI Bandhan Bank Bank MFIN FIMMDA Bank of Baroda Bank UFF FEDAI Sahamati FIMMDA Bank of Ceylon Bank FEDAI FIMMDA Bank of India Bank FEDAI FIMMDA Bank of Maharashtra Bank FEDAI FIMMDA BNP Paribas Bank FEDAI FIMMDA Canara Bank Bank FEDAI FIMMDA Central Bank of India Bank FEDAI FIMMDA CreditAccess Life Insurance Limited Insurer Sahamati RBI DBS Bank India Limited Bank FEDAI FIMMDA Export-Import Bank of India Development FI FEDAI FIMMDA HDFC Bank Limited Bank FEDAI Sahamati ICICI Bank Bank MFIN Sahamati ICICI Prudential Life Insurance Company Limited Insurer FIMMDA RBI ICICI Securities Primary Dealership Limited Primary Dealer FEDAI FIMMDA IDFC First Bank Bank MFIN FIMMDA IDFC FIRST Bank Limited Bank FEDAI Sahamati Indian Bank Bank FEDAI FIMMDA Indian Overseas Bank Bank FEDAI FIMMDA IndusInd Bank Bank MFIN FIMMDA IndusInd Bank Limited Bank FEDAI Sahamati Industrial and Commercial Bank of China Limited Bank FEDAI FIMMDA Industrial Bank of Korea Bank FEDAI FIMMDA KEB Hana Bank Bank FEDAI FIMMDA Kookmin Bank Bank FEDAI FIMMDA Kotak Mahindra Bank Limited Bank FEDAI Sahamati Life Insurance Corporation of India Insurer FIMMDA RBI Light Microfinance NBFC-MFI UFF MFIN Mizuho Bank Limited Bank FEDAI FIMMDA NABARD Development FI Sahamati FIMMDA Punjab National Bank Bank FEDAI Sahamati FIMMDA Qatar National Bank (Q.P.S.C.) Bank FEDAI FIMMDA RBL Bank Bank UFF MFIN FIMMDA SBI Life Insurance Company Limited Insurer FIMMDA RBI SBI Mutual Fund AMC / Mutual Fund Sahamati AMFI Small Industries Development Bank of India Development FI FEDAI Sahamati Standard Chartered Bank Bank FEDAI FIMMDA State Bank of India Bank FEDAI FIMMDA The Clearing Corporation of India Ltd Market Infrastructure FEDAI FIMMDA The South Indian Bank Ltd Bank Sahamati FIMMDA UBS AG Bank FEDAI FIMMDA UCO Bank Bank FEDAI FIMMDA Ujjivan Small Finance Bank Small Finance Bank Sahamati FIMMDA Union Bank of India Bank FEDAI FIMMDA Unity Small Finance Bank Small Finance Bank MFIN FIMMDA Woori Bank Bank FEDAI FIMMDA Yes Bank Bank MFIN FIMMDA 
+ Organisation Type SROs Aditya Birla Health Insurance Co Ltd Insurer Sahamati RBI Apollo Finvest NBFC FACE UFF Aspire Fintech / LSP FACE UFF AU Small Finance Bank Limited Small Finance Bank FEDAI Sahamati FIMMDA Axis Bank Limited Bank Sahamati FIMMDA Axis Mutual Fund AMC / Mutual Fund Sahamati AMFI Bajaj Life Insurance Limited Insurer Sahamati RBI Bandhan Bank Bank MFIN FIMMDA Bank of Baroda Bank UFF FEDAI Sahamati FIMMDA Bank of Ceylon Bank FEDAI FIMMDA Bank of India Bank FEDAI FIMMDA Bank of Maharashtra Bank FEDAI FIMMDA BharatPe Payments / PSO FACE UFF BNP Paribas Bank FEDAI FIMMDA Branch Fintech / LSP FACE UFF Bureau Tech / TSP FACE UFF CADRE Other / Services FACE UFF Canara Bank Bank FEDAI FIMMDA Central Bank of India Bank FEDAI FIMMDA CreditAccess Life Insurance Limited Insurer Sahamati RBI DBS Bank India Limited Bank FEDAI FIMMDA Decentro Tech / TSP FACE UFF Export-Import Bank of India Development FI FEDAI FIMMDA GetVantage Fintech / LSP FACE UFF HDFC Bank Limited Bank FEDAI Sahamati HyperVerge Tech / TSP FACE UFF ICICI Bank Bank MFIN Sahamati ICICI Prudential Life Insurance Company Limited Insurer FIMMDA RBI ICICI Securities Primary Dealership Limited Primary Dealer FEDAI FIMMDA IDFC First Bank Bank MFIN FIMMDA IDFC FIRST Bank Limited Bank FEDAI Sahamati InCred NBFC FACE UFF Indian Bank Bank FEDAI FIMMDA Indian Overseas Bank Bank FEDAI FIMMDA IndusInd Bank Bank MFIN FIMMDA IndusInd Bank Limited Bank FEDAI Sahamati Industrial and Commercial Bank of China Limited Bank FEDAI FIMMDA Industrial Bank of Korea Bank FEDAI FIMMDA KEB Hana Bank Bank FEDAI FIMMDA Kookmin Bank Bank FEDAI FIMMDA Kotak Mahindra Bank Limited Bank FEDAI Sahamati KreditBee Fintech / LSP FACE UFF Life Insurance Corporation of India Insurer FIMMDA RBI Light Microfinance NBFC-MFI UFF MFIN Mizuho Bank Limited Bank FEDAI FIMMDA MobiKwik Payments / PSO FACE UFF Moneyview Fintech / LSP FACE UFF NABARD Development FI Sahamati FIMMDA Northern Arc NBFC FACE UFF Paisabazaar Fintech / LSP FACE UFF Paytm Payments / PSO FACE UFF Perfios Tech / TSP FACE UFF Progcap Fintech / LSP FACE UFF Punjab National Bank Bank FEDAI Sahamati FIMMDA Qatar National Bank (Q.P.S.C.) Bank FEDAI FIMMDA RBL Bank Bank UFF MFIN FIMMDA Revfin Fintech / LSP FACE UFF Saafe Tech / TSP FACE UFF SBI Life Insurance Company Limited Insurer FIMMDA RBI SBI Mutual Fund AMC / Mutual Fund Sahamati AMFI Small Industries Development Bank of India Development FI FEDAI Sahamati Standard Chartered Bank Bank FEDAI FIMMDA State Bank of India Bank FEDAI FIMMDA The Clearing Corporation of India Ltd Market Infrastructure FEDAI FIMMDA The South Indian Bank Ltd Bank Sahamati FIMMDA True Balance Payments / PSO FACE UFF UBS AG Bank FEDAI FIMMDA UCO Bank Bank FEDAI FIMMDA Ujjivan Small Finance Bank Small Finance Bank Sahamati FIMMDA Uni Fintech / LSP FACE UFF Union Bank of India Bank FEDAI FIMMDA Unity Small Finance Bank Small Finance Bank MFIN FIMMDA Woori Bank Bank FEDAI FIMMDA Yes Bank Bank MFIN FIMMDA Zeta Tech / TSP FACE UFF 
 
  People in 2+ SROs 
  Person Roles Jiji Mammen FIDC: Advisory Council; Sa-Dhan: Executive Director & CEO N S Vishwanathan FIDC: Governing Council Member (Additional Director wef 2026-06-23); UFF: Independent Board Member Shachindra Nath FIDC: Governing Council Member; UFF: EC Member Sugandh Saxena FACE: Managing Director & CEO (first CEO, appointed Aug 2021); MFIN: Managing Director & CEO (first CEO, appointed Aug 2021) 
@@ -445,7 +445,7 @@ Social media monitor · tracked SROs
 
  How this is monitored 
 
- The daily refresh re-fetches the SROs’ own pages, then a drift check ( scripts/social_check.py ) confirms every ✓-marked account is still linked from its official site. Last drift check 2026-11-30: 23/23 official-site links still live. 
+ The daily refresh re-fetches the SROs’ own pages, then a drift check ( scripts/social_check.py ) confirms every ✓-marked account is still linked from its official site. Last drift check 2026-12-17: 19/23 official-site links still live. ⚠ No longer linked: face:x:@FACEOfIndiaOrg, face:linkedin:company/faceofindiaorg, face:facebook:FACEOfIndiaOrgg, face:instagram:faceofindiaorg 
  X, LinkedIn, Facebook and Instagram block robots, so follower counts and post contents are not scraped here — links are curated, dated (verified 2026-09-25) and re-verified in the direction platforms can’t block: the SRO’s own website. 
  A handle vanishing from an official site is the cheapest early signal of a rebrand, a takeover or a quietly deleted account — it shows here as a ⚠ flag. 
  Spotted a new or dead handle? It’s a one-row fix in data/social.csv (CC BY 4.0).
@@ -492,7 +492,7 @@ RBI · SRO register
 
  Recognised (RBI) 2024-08-28 
  Status Active SRO-FT 
- Listed members n/p (no public roster) 
+ Listed members 86 (37 Fintech / LSP · 18 Tech / TSP · 13 Payments / PSO · 10 NBFC) 
  Site faceofindia.org 
 
  Why it matters if you borrow or pay 
@@ -504,9 +504,10 @@ RBI · SRO register
  Governance 
  Board / Governing Council Name Role Affiliation Ram Rastogi Independent Director & Chair Manoranjan Mishra Independent Director Avtar Monga Independent Director Srinath Sridharan Independent Director Nitin Gupta Member Director Madhusudan Ekambaram Member Director Sanjay Aggarwal Member Director Vineet Sukumar Member Director Hemant Gala Member Director PhonePe Rajiv Naresh Member Director Navi Executive Committee / Office bearers Name Role Affiliation Sugandh Saxena Managing Director & CEO (first CEO, appointed Aug 2021) Dheeraj Bhardwaj Vice President - Technology Jay Tripathi Vice President Monami Dasgupta AVP - Policy & Research Board committees Name Role Affiliation Ashish Goyal Audit, Finance & Remuneration Committee Avtar Monga Audit, Finance & Remuneration Committee Srinath Sridharan Audit, Finance & Remuneration Committee Vineet Sukumar Audit, Finance & Remuneration Committee 
 
- Members (0) 
+ Members (86) 
 
  Organisation Type Website 
+ Airpay member Airtel Finance member www.airtel.in/airtel-finance AngelOne member www.angelone.in Apollo Finvest member www.apollofinvest.in Aspire member www.letsaspire.in Ayekart member www.ayekart.com Bajaj Finserv member www.bajajfinserv.in Bankbazaar member www.bankbazaar.com BharatPe member www.bharatpe.com BillMart member www.billmart.in BimaPay member www.bimapay.in Branch member www.branch.co.in Bureau member www.bureau.id CADRE member www.cadre.org.in Cashfree Payments member www.cashfree.com Castler member www.castler.com Credgenics member www.credgenics.com Credit Saison India member www.creditsaison.in CRIF member www.crif.com/in Decentro member www.decentro.tech Digio member www.digio.in Doqfy member www.doqfy.in DPDzero member www.dpdzero.com Easebuzz member www.easebuzz.in Faircent member www.faircent.com Fibe member www.fibe.in FinAGG member www.finagg.in Finarkein member www.finarkein.com Finbox member www.finbox.in finmantri member finmantri.com Finvu member www.finvu.in Flexmoney member www.flexmoney.in GetVantage member www.getvantage.co Glimmer Technologies member www.glimmertech.in Gnani.ai member www.gnani.ai Groww member www.groww.in HyperVerge member www.hyperverge.co IDfy member www.idfy.com InCred member www.incred.com India Gold member www.indiagold.co Kissht member www.kissht.com Knight Fintech member www.knightfintech.com KreditBee member www.kreditbee.in LeadSquared member www.leadsquared.com Lendbox member www.lendbox.in LightMoney member www.lightmoney.in LiquiLoans member www.liquiloans.com Lxme member www.lxme.in Manipal Fintech member www.manipalfintech.com MAS Financial member www.masfin.in MicroSave Consulting member www.microsave.net MobiKwik member www.mobikwik.com Moneyview member www.moneyview.in Navanc member www.navanc.com Newtap Finance member www.newtap.in Northern Arc member www.northernarc.com Novopay member www.novopay.in Olyv member www.olyv.co.in OneCard member www.getonecard.app OneMoney member www.onemoney.in OnGrid member www.ongrid.in Paisabazaar member www.paisabazaar.com Pay Nearby member www.paynearby.in Paytm member www.paytm.com PayU member www.payu.in Perfios member www.perfios.com PhonePe member www.phonepe.com Pine Labs member www.pinelabs.com Pocketly member www.pocketly.in Progcap member www.progcap.com Razorpay member www.razorpay.com Revfin member www.revfin.in Rezolv member www.getrezolv.com Rinncrest member rinncrest.in Rupeek member www.rupeek.com Saafe member www.saafe.in Simpl member www.simpl.credit Spocto X member www.spocto.com Stable Money member www.stablemoney.in Surepass member www.surepass.io TransBnk member www.transbnk.co.in True Balance member www.truebalanceindia.com Uni member www.uni.cards Zerodha Capital member www.zerodha.com Zeta member www.zeta.tech Zoop Money member www.zoop.one 
 
  Captured from https://faceofindia.org/membership/ on 2026-09-10. Marketing rosters, not filings — see methodology . 
 
