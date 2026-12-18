@@ -6,8 +6,16 @@ cd "$(dirname "$0")/.."
 
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
 RAW=data/raw
-fetch() { # fetch <url> <outfile>
-  curl -sL --max-time 40 -A "$UA" "$1" -o "$2" && [ -s "$2" ]
+# fetch <url> <outfile>: keeps the previous copy when the response is a hosting/WAF
+# interstitial (e.g. the "Site Unavailable" 429 page unifiedfintech.in serves to
+# datacenter IPs) instead of overwriting good raw data with an error page.
+fetch() {
+  local tmp; tmp="$(mktemp)"
+  if curl -sL --max-time 40 -A "$UA" "$1" -o "$tmp" && [ -s "$tmp" ] \
+     && ! grep -qiE "site unavailable|site is currently unavailable|access denied" "$tmp"; then
+    mv "$tmp" "$2"; return 0
+  fi
+  rm -f "$tmp"; return 1
 }
 
 FAILED=0
